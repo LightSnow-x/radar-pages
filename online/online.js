@@ -14,7 +14,8 @@
     sgame:{english:'Honor of Kings',image:'sgame.ico',site:'https://www.honorofkings.com/'},
     yhtj:{english:'Lost Light',image:'yhtj.png',site:'https://yhtj.163.com/'},
     lolm:{english:'League of Legends: Wild Rift',image:'lolm.svg',site:'https://lolm.qq.com/'},
-    valorant:{english:'Valorant Mobile',image:'valorant.png',site:'https://valm.qq.com/'}
+    valorant:{english:'Valorant Mobile',image:'valorant.png',site:'https://valm.qq.com/'},
+    cfxf:{english:'CFXF',image:'black-snow.svg'}
   };
   function node(tag,className,text) {
     const element=document.createElement(tag);element.className=className;
